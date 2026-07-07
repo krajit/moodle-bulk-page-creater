@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="10" moduleid="10" modulename="page" contextid="109">
+  <page id="10">
+    <name>Example 7</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;A particle moves with position function \(\mathbf{r}(t) = \langle t^2, t^2, t^3 \rangle\). Find the tangential and normal components of acceleration.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Solution.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{r}(t) = t^2\,\mathbf{i} + t^2\,\mathbf{j} + t^3\,\mathbf{k}
+\]&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{r}'(t) = 2t\,\mathbf{i} + 2t\,\mathbf{j} + 3t^2\,\mathbf{k}
+\]&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{r}''(t) = 2\,\mathbf{i} + 2\,\mathbf{j} + 6t\,\mathbf{k}
+\]&lt;/p&gt;
+&lt;p&gt;\[
+|\mathbf{r}'(t)| = \sqrt{8t^2 + 9t^4}
+\]&lt;/p&gt;
+&lt;p&gt;Therefore Equation 9 gives the tangential component as&lt;/p&gt;
+&lt;p&gt;\[
+a_T = \frac{\mathbf{r}'(t)\cdot\mathbf{r}''(t)}{|\mathbf{r}'(t)|} = \frac{8t + 18t^3}{\sqrt{8t^2 + 9t^4}}
+\]&lt;/p&gt;
+&lt;p&gt;Since&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{r}'(t)\times\mathbf{r}''(t) = \begin{vmatrix}\mathbf{i} &amp; \mathbf{j} &amp; \mathbf{k} \\ 2t &amp; 2t &amp; 3t^2 \\ 2 &amp; 2 &amp; 6t\end{vmatrix} = 6t^2\,\mathbf{i} - 6t^2\,\mathbf{j}
+\]&lt;/p&gt;
+&lt;p&gt;Equation 10 gives the normal component as&lt;/p&gt;
+&lt;p&gt;\[
+a_N = \frac{|\mathbf{r}'(t)\times\mathbf{r}''(t)|}{|\mathbf{r}'(t)|} = \frac{6\sqrt{2}\,t^2}{\sqrt{8t^2 + 9t^4}}
+\]&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

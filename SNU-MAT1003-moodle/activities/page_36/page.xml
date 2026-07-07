@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="36" moduleid="36" modulename="page" contextid="135">
+  <page id="36">
+    <name>Exercise 25</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;A ball is thrown at an angle of 45° to the ground. If the ball lands 90 m away, what was the initial speed of the ball?&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

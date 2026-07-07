@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="42" moduleid="42" modulename="page" contextid="141">
+  <page id="42">
+    <name>Exercise 31</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;A ball is thrown eastward into the air from the origin (in the direction of the positive \(x\)-axis). The initial velocity is \(50\,\mathbf{i} + 80\,\mathbf{k}\), with speed measured in feet per second. The spin of the ball results in a southward acceleration of \(4\;\text{ft/s}^2\), so the acceleration vector is \(\mathbf{a} = -4\,\mathbf{j} - 32\,\mathbf{k}\). Where does the ball land and with what speed?&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

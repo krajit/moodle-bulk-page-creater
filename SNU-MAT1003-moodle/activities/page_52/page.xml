@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="52" moduleid="52" modulename="page" contextid="151">
+  <page id="52">
+    <name>Exercise 41</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;Find the tangential and normal components of the acceleration vector at the given point.&lt;/p&gt;
+&lt;p&gt;\[\mathbf{r}(t) = \ln t\,\mathbf{i} + (t^2 + 3t)\,\mathbf{j} + 4\sqrt{t}\,\mathbf{k},\quad (0,\,4,\,4)\]&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

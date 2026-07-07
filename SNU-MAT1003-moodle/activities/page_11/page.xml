@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="11" moduleid="11" modulename="page" contextid="110">
+  <page id="11">
+    <name>Kepler's Laws of Planetary Motion</name>
+    <intro>&lt;p&gt;Kepler's three laws and proof of the First Law from Newton's Laws.&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;We now describe one of the great accomplishments of calculus by showing how the material of this chapter can be used to prove Kepler's laws of planetary motion. After 20 years of studying the astronomical observations of the Danish astronomer Tycho Brahe, the German mathematician and astronomer Johannes Kepler (1571–1630) formulated the following three laws.&lt;/p&gt;
+&lt;p&gt;&lt;blockquote&gt; &lt;strong&gt;Kepler's Laws&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;ol&gt; &lt;li&gt;A planet revolves around the sun in an elliptical orbit with the sun at one focus.&lt;/li&gt; &lt;li&gt;The line joining the sun to a planet sweeps out equal areas in equal times.&lt;/li&gt; &lt;li&gt;The square of the period of revolution of a planet is proportional to the cube of the length of the major axis of its orbit.&lt;/li&gt; &lt;/ol&gt; &lt;/blockquote&gt;&lt;/p&gt;
+&lt;p&gt;In his book &lt;em&gt;Principia Mathematica&lt;/em&gt; of 1687, Sir Isaac Newton was able to show that these three laws are consequences of two of his own laws, the Second Law of Motion and the Law of Universal Gravitation. In what follows we prove Kepler's First Law. The remaining laws are left as exercises (with hints).&lt;/p&gt;
+&lt;p&gt;Since the gravitational force of the sun on a planet is so much larger than the forces exerted by other celestial bodies, we can safely ignore all bodies in the universe except the sun and one planet revolving about it. We use a coordinate system with the sun at the origin and we let \(\mathbf{r} = \mathbf{r}(t)\) be the position vector of the planet. The velocity vector is \(\mathbf{v} = \mathbf{r}'\) and the acceleration vector is \(\mathbf{a} = \mathbf{r}''\). We use the following laws of Newton:&lt;/p&gt;
+&lt;p&gt;\[
+\text{Second Law of Motion:} \qquad \mathbf{F} = m\mathbf{a}
+\]&lt;/p&gt;
+&lt;p&gt;\[
+\text{Law of Gravitation:} \qquad \mathbf{F} = -\frac{GMm}{r^3}\mathbf{r} = -\frac{GMm}{r^2}\mathbf{u}
+\]&lt;/p&gt;
+&lt;p&gt;where \(\mathbf{F}\) is the gravitational force on the planet, \(m\) and \(M\) are the masses of the planet and the sun, \(G\) is the gravitational constant, \(r = |\mathbf{r}|\), and \(\mathbf{u} = (1/r)\mathbf{r}\) is the unit vector in the direction of \(\mathbf{r}\).&lt;/p&gt;
+&lt;p&gt;We first show that the planet moves in one plane. By equating the expressions for \(\mathbf{F}\) in Newton's two laws, we find that&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{a} = -\frac{GM}{r^3}\,\mathbf{r}
+\]&lt;/p&gt;
+&lt;p&gt;and so \(\mathbf{a}\) is parallel to \(\mathbf{r}\). It follows that \(\mathbf{r}\times\mathbf{a} = \mathbf{0}\). We use Formula 5 in Theorem 13.2.3 to write&lt;/p&gt;
+&lt;p&gt;\[
+\frac{d}{dt}(\mathbf{r}\times\mathbf{v}) = \mathbf{r}'\times\mathbf{v} + \mathbf{r}\times\mathbf{v}' = \mathbf{v}\times\mathbf{v} + \mathbf{r}\times\mathbf{a} = \mathbf{0} + \mathbf{0} = \mathbf{0}
+\]&lt;/p&gt;
+&lt;p&gt;Therefore \(\mathbf{r}\times\mathbf{v} = \mathbf{h}\) where \(\mathbf{h}\) is a constant vector. (We may assume that \(\mathbf{h}\neq\mathbf{0}\); that is, \(\mathbf{r}\) and \(\mathbf{v}\) are not parallel.) This means that the vector \(\mathbf{r} = \mathbf{r}(t)\) is perpendicular to \(\mathbf{h}\) for all values of \(t\), so the planet always lies in the plane through the origin perpendicular to \(\mathbf{h}\). Thus the orbit of the planet is a plane curve.&lt;/p&gt;
+&lt;p&gt;To prove Kepler's First Law we rewrite the vector \(\mathbf{h}\) as follows:&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{h} = \mathbf{r}\times\mathbf{v} = \mathbf{r}\times\mathbf{r}' = r\mathbf{u}\times(r\mathbf{u})' = r\mathbf{u}\times(r\mathbf{u}' + r'\mathbf{u})
+\]&lt;/p&gt;
+&lt;p&gt;\[
+= r^2(\mathbf{u}\times\mathbf{u}') + rr'(\mathbf{u}\times\mathbf{u}) = r^2(\mathbf{u}\times\mathbf{u}')
+\]&lt;/p&gt;
+&lt;p&gt;Then&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{a}\times\mathbf{h} = -\frac{GM}{r^2}\,\mathbf{u}\times(r^2(\mathbf{u}\times\mathbf{u}')) = -GM\,\mathbf{u}\times(\mathbf{u}\times\mathbf{u}')
+\]&lt;/p&gt;
+&lt;p&gt;\[
+= -GM[(\mathbf{u}\cdot\mathbf{u}')\mathbf{u} - (\mathbf{u}\cdot\mathbf{u})\mathbf{u}'] \qquad (\text{by Theorem 12.4.11, Property 6})
+\]&lt;/p&gt;
+&lt;p&gt;But \(\mathbf{u}\cdot\mathbf{u} = |\mathbf{u}|^2 = 1\) and, since \(|\mathbf{u}(t)| = 1\), it follows from Example 13.2.4 that \(\mathbf{u}\cdot\mathbf{u}' = 0\). Therefore&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{a}\times\mathbf{h} = GM\,\mathbf{u}'
+\]&lt;/p&gt;
+&lt;p&gt;and so \((\mathbf{v}\times\mathbf{h})' = \mathbf{v}'\times\mathbf{h} = \mathbf{a}\times\mathbf{h} = GM\,\mathbf{u}'\).&lt;/p&gt;
+&lt;p&gt;Integrating both sides of this equation, we get&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{v}\times\mathbf{h} = GM\,\mathbf{u} + \mathbf{c} \tag{11}
+\]&lt;/p&gt;
+&lt;p&gt;where \(\mathbf{c}\) is a constant vector.&lt;/p&gt;
+&lt;p&gt;At this point it is convenient to choose the coordinate axes so that the standard basis vector \(\mathbf{k}\) points in the direction of the vector \(\mathbf{h}\). Then the planet moves in the \(xy\)-plane. Since both \(\mathbf{v}\times\mathbf{h}\) and \(\mathbf{u}\) are perpendicular to \(\mathbf{h}\), Equation 11 shows that \(\mathbf{c}\) lies in the \(xy\)-plane. This means that we can choose the \(x\)- and \(y\)-axes so that the vector \(\mathbf{i}\) lies in the direction of \(\mathbf{c}\), as shown in Figure 8.&lt;/p&gt;
+&lt;p&gt;If \(\theta\) is the angle between \(\mathbf{c}\) and \(\mathbf{r}\), then \((r, \theta)\) are polar coordinates of the planet. From Equation 11 we have&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{r}\cdot(\mathbf{v}\times\mathbf{h}) = \mathbf{r}\cdot(GM\,\mathbf{u}+\mathbf{c}) = GM\,\mathbf{r}\cdot\mathbf{u} + \mathbf{r}\cdot\mathbf{c}
+\]&lt;/p&gt;
+&lt;p&gt;\[
+= GMr\,\mathbf{u}\cdot\mathbf{u} + |\mathbf{r}||\mathbf{c}|\cos\theta = GMr + rc\cos\theta
+\]&lt;/p&gt;
+&lt;p&gt;where \(c = |\mathbf{c}|\). Then&lt;/p&gt;
+&lt;p&gt;\[
+r = \frac{\mathbf{r}\cdot(\mathbf{v}\times\mathbf{h})}{GM + c\cos\theta} = \frac{1}{GM}\cdot\frac{\mathbf{r}\cdot(\mathbf{v}\times\mathbf{h})}{1+e\cos\theta}
+\]&lt;/p&gt;
+&lt;p&gt;where \(e = c/(GM)\). But&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{r}\cdot(\mathbf{v}\times\mathbf{h}) = (\mathbf{r}\times\mathbf{v})\cdot\mathbf{h} = \mathbf{h}\cdot\mathbf{h} = |\mathbf{h}|^2 = h^2
+\]&lt;/p&gt;
+&lt;p&gt;where \(h = |\mathbf{h}|\). So \(r = h^2/(GM)/(1+e\cos\theta)\). Writing \(d = h^2/c\), we obtain the equation&lt;/p&gt;
+&lt;p&gt;\[
+r = \frac{ed}{1 + e\cos\theta} \tag{12}
+\]&lt;/p&gt;
+&lt;p&gt;Comparing with Theorem 10.6.6, we see that Equation 12 is the polar equation of a conic section with focus at the origin and eccentricity \(e\). We know that the orbit of a planet is a closed curve and so the conic must be an ellipse.&lt;/p&gt;
+&lt;p&gt;This completes the derivation of Kepler's First Law. The derivation of the Second and Third Laws is guided in the Applied Project following the exercises.&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

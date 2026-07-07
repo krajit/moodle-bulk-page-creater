@@ -1,0 +1,644 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<moodle_backup>
+  <information>
+    <name>backup-moodle2-course-1-SNU-MAT1003-generated.mbz</name>
+    <moodle_version>2026042000</moodle_version>
+    <moodle_release>5.2 (Build: 20260420)</moodle_release>
+    <backup_version>2026042000</backup_version>
+    <backup_release>5.2</backup_release>
+    <backup_date>1751328000</backup_date>
+    <mnet_remoteusers>0</mnet_remoteusers>
+    <include_files>1</include_files>
+    <include_file_references_to_external_content>0</include_file_references_to_external_content>
+    <original_wwwroot>http://localhost</original_wwwroot>
+    <original_site_identifier_hash>generated</original_site_identifier_hash>
+    <original_course_id>1</original_course_id>
+    <original_course_format>topics</original_course_format>
+    <original_course_fullname>12.1 Three-Dimensional Coordinate Systems</original_course_fullname>
+    <original_course_shortname>SNU-MAT1003</original_course_shortname>
+    <original_course_startdate>1751328000</original_course_startdate>
+    <original_course_enddate>0</original_course_enddate>
+    <original_course_contextid>2</original_course_contextid>
+    <original_system_contextid>1</original_system_contextid>
+    <details>
+      <detail backup_id="generated">
+        <type>course</type><format>moodle2</format>
+        <interactive>1</interactive><mode>10</mode>
+        <execution>1</execution><executiontime>0</executiontime>
+      </detail>
+    </details>
+    <contents>
+      <activities>
+        <activity>
+          <moduleid>1</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Velocity and Acceleration</title>
+          <directory>activities/page_1</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>2</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Example 1</title>
+          <directory>activities/page_2</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>3</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Example 2</title>
+          <directory>activities/page_3</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>4</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Example 3</title>
+          <directory>activities/page_4</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>5</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Example 4</title>
+          <directory>activities/page_5</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>6</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Projectile Motion</title>
+          <directory>activities/page_6</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>7</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Example 5</title>
+          <directory>activities/page_7</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>8</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Example 6</title>
+          <directory>activities/page_8</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>9</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Tangential and Normal Components of Acceleration</title>
+          <directory>activities/page_9</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>10</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Example 7</title>
+          <directory>activities/page_10</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>11</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Kepler's Laws of Planetary Motion</title>
+          <directory>activities/page_11</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>12</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 1</title>
+          <directory>activities/page_12</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>13</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 2</title>
+          <directory>activities/page_13</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>14</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 3</title>
+          <directory>activities/page_14</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>15</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 4</title>
+          <directory>activities/page_15</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>16</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 5</title>
+          <directory>activities/page_16</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>17</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 6</title>
+          <directory>activities/page_17</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>18</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 7</title>
+          <directory>activities/page_18</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>19</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 8</title>
+          <directory>activities/page_19</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>20</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 9</title>
+          <directory>activities/page_20</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>21</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 10</title>
+          <directory>activities/page_21</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>22</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 11</title>
+          <directory>activities/page_22</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>23</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 12</title>
+          <directory>activities/page_23</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>24</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 13</title>
+          <directory>activities/page_24</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>25</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 14</title>
+          <directory>activities/page_25</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>26</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 15</title>
+          <directory>activities/page_26</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>27</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 16</title>
+          <directory>activities/page_27</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>28</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 17</title>
+          <directory>activities/page_28</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>29</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 18</title>
+          <directory>activities/page_29</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>30</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 19</title>
+          <directory>activities/page_30</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>31</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 20</title>
+          <directory>activities/page_31</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>32</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 21</title>
+          <directory>activities/page_32</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>33</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 22</title>
+          <directory>activities/page_33</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>34</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 23</title>
+          <directory>activities/page_34</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>35</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 24</title>
+          <directory>activities/page_35</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>36</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 25</title>
+          <directory>activities/page_36</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>37</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 26</title>
+          <directory>activities/page_37</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>38</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 27</title>
+          <directory>activities/page_38</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>39</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 28</title>
+          <directory>activities/page_39</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>40</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 29</title>
+          <directory>activities/page_40</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>41</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 30</title>
+          <directory>activities/page_41</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>42</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 31</title>
+          <directory>activities/page_42</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>43</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 32</title>
+          <directory>activities/page_43</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>44</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 33</title>
+          <directory>activities/page_44</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>45</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 34</title>
+          <directory>activities/page_45</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>46</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 35</title>
+          <directory>activities/page_46</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>47</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 36</title>
+          <directory>activities/page_47</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>48</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 37</title>
+          <directory>activities/page_48</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>49</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 38</title>
+          <directory>activities/page_49</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>50</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 39</title>
+          <directory>activities/page_50</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>51</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 40</title>
+          <directory>activities/page_51</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>52</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 41</title>
+          <directory>activities/page_52</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>53</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 42</title>
+          <directory>activities/page_53</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>54</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 43</title>
+          <directory>activities/page_54</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>55</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 44</title>
+          <directory>activities/page_55</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>56</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 45</title>
+          <directory>activities/page_56</directory>
+          <insubsection></insubsection>
+        </activity>
+        <activity>
+          <moduleid>57</moduleid>
+          <sectionid>1</sectionid>
+          <modulename>page</modulename>
+          <title>Exercise 46</title>
+          <directory>activities/page_57</directory>
+          <insubsection></insubsection>
+        </activity>
+      </activities>
+      <sections>
+        <section>
+          <sectionid>1</sectionid>
+          <title>12.1 Three-Dimensional Coordinate Systems</title>
+          <directory>sections/section_1</directory>
+          <parentcmid></parentcmid>
+          <modname></modname>
+        </section>
+      </sections>
+      <course>
+        <courseid>1</courseid>
+        <title>SNU-MAT1003</title>
+        <directory>course</directory>
+      </course>
+    </contents>
+    <settings>
+      <setting><level>root</level><name>filename</name><value>backup-moodle2-course-1-SNU-MAT1003-generated.mbz</value></setting>
+      <setting><level>root</level><name>imscc11</name><value>0</value></setting>
+      <setting><level>root</level><name>users</name><value>0</value></setting>
+      <setting><level>root</level><name>anonymize</name><value>0</value></setting>
+      <setting><level>root</level><name>role_assignments</name><value>0</value></setting>
+      <setting><level>root</level><name>activities</name><value>1</value></setting>
+      <setting><level>root</level><name>blocks</name><value>0</value></setting>
+      <setting><level>root</level><name>files</name><value>1</value></setting>
+      <setting><level>root</level><name>filters</name><value>0</value></setting>
+      <setting><level>root</level><name>comments</name><value>0</value></setting>
+      <setting><level>root</level><name>badges</name><value>0</value></setting>
+      <setting><level>root</level><name>calendarevents</name><value>0</value></setting>
+      <setting><level>root</level><name>userscompletion</name><value>0</value></setting>
+      <setting><level>root</level><name>logs</name><value>0</value></setting>
+      <setting><level>root</level><name>grade_histories</name><value>0</value></setting>
+      <setting><level>root</level><name>groups</name><value>0</value></setting>
+      <setting><level>root</level><name>competencies</name><value>0</value></setting>
+      <setting><level>root</level><name>customfield</name><value>0</value></setting>
+      <setting><level>root</level><name>contentbankcontent</name><value>0</value></setting>
+      <setting><level>root</level><name>xapistate</name><value>0</value></setting>
+      <setting><level>root</level><name>legacyfiles</name><value>0</value></setting>
+      <setting><level>section</level><section>section_1</section><name>section_1_included</name><value>1</value></setting>
+      <setting><level>section</level><section>section_1</section><name>section_1_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_1</activity><name>page_1_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_1</activity><name>page_1_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_2</activity><name>page_2_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_2</activity><name>page_2_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_3</activity><name>page_3_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_3</activity><name>page_3_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_4</activity><name>page_4_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_4</activity><name>page_4_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_5</activity><name>page_5_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_5</activity><name>page_5_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_6</activity><name>page_6_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_6</activity><name>page_6_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_7</activity><name>page_7_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_7</activity><name>page_7_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_8</activity><name>page_8_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_8</activity><name>page_8_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_9</activity><name>page_9_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_9</activity><name>page_9_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_10</activity><name>page_10_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_10</activity><name>page_10_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_11</activity><name>page_11_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_11</activity><name>page_11_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_12</activity><name>page_12_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_12</activity><name>page_12_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_13</activity><name>page_13_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_13</activity><name>page_13_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_14</activity><name>page_14_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_14</activity><name>page_14_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_15</activity><name>page_15_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_15</activity><name>page_15_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_16</activity><name>page_16_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_16</activity><name>page_16_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_17</activity><name>page_17_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_17</activity><name>page_17_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_18</activity><name>page_18_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_18</activity><name>page_18_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_19</activity><name>page_19_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_19</activity><name>page_19_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_20</activity><name>page_20_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_20</activity><name>page_20_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_21</activity><name>page_21_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_21</activity><name>page_21_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_22</activity><name>page_22_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_22</activity><name>page_22_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_23</activity><name>page_23_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_23</activity><name>page_23_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_24</activity><name>page_24_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_24</activity><name>page_24_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_25</activity><name>page_25_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_25</activity><name>page_25_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_26</activity><name>page_26_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_26</activity><name>page_26_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_27</activity><name>page_27_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_27</activity><name>page_27_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_28</activity><name>page_28_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_28</activity><name>page_28_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_29</activity><name>page_29_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_29</activity><name>page_29_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_30</activity><name>page_30_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_30</activity><name>page_30_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_31</activity><name>page_31_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_31</activity><name>page_31_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_32</activity><name>page_32_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_32</activity><name>page_32_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_33</activity><name>page_33_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_33</activity><name>page_33_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_34</activity><name>page_34_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_34</activity><name>page_34_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_35</activity><name>page_35_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_35</activity><name>page_35_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_36</activity><name>page_36_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_36</activity><name>page_36_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_37</activity><name>page_37_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_37</activity><name>page_37_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_38</activity><name>page_38_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_38</activity><name>page_38_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_39</activity><name>page_39_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_39</activity><name>page_39_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_40</activity><name>page_40_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_40</activity><name>page_40_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_41</activity><name>page_41_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_41</activity><name>page_41_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_42</activity><name>page_42_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_42</activity><name>page_42_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_43</activity><name>page_43_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_43</activity><name>page_43_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_44</activity><name>page_44_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_44</activity><name>page_44_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_45</activity><name>page_45_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_45</activity><name>page_45_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_46</activity><name>page_46_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_46</activity><name>page_46_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_47</activity><name>page_47_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_47</activity><name>page_47_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_48</activity><name>page_48_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_48</activity><name>page_48_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_49</activity><name>page_49_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_49</activity><name>page_49_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_50</activity><name>page_50_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_50</activity><name>page_50_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_51</activity><name>page_51_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_51</activity><name>page_51_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_52</activity><name>page_52_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_52</activity><name>page_52_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_53</activity><name>page_53_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_53</activity><name>page_53_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_54</activity><name>page_54_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_54</activity><name>page_54_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_55</activity><name>page_55_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_55</activity><name>page_55_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_56</activity><name>page_56_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_56</activity><name>page_56_userinfo</name><value>0</value></setting>
+      <setting><level>activity</level><activity>page_57</activity><name>page_57_included</name><value>1</value></setting>
+      <setting><level>activity</level><activity>page_57</activity><name>page_57_userinfo</name><value>0</value></setting>
+    </settings>
+  </information>
+</moodle_backup>

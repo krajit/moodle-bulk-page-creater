@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="13" moduleid="13" modulename="page" contextid="112">
+  <page id="13">
+    <name>Exercise 2</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;The figure shows the path of a particle that moves with position vector \(\mathbf{r}(t)\) at time \(t\). [See textbook Figure for Exercise 2. The figure shows the curve in the \(xy\)-plane with position vectors \(\mathbf{r}(1.5)\), \(\mathbf{r}(2)\), and \(\mathbf{r}(2.4)\) indicated.]&lt;/p&gt;
+&lt;p&gt;(a) Draw a vector that represents the average velocity of the particle over the time interval \(2 \leq t \leq 2.4\).&lt;/p&gt;
+&lt;p&gt;(b) Draw a vector that represents the average velocity over the time interval \(1.5 \leq t \leq 2\).&lt;/p&gt;
+&lt;p&gt;(c) Write an expression for the velocity vector \(\mathbf{v}(2)\).&lt;/p&gt;
+&lt;p&gt;(d) Draw an approximation to the vector \(\mathbf{v}(2)\) and estimate the speed of the particle at \(t = 2\).&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

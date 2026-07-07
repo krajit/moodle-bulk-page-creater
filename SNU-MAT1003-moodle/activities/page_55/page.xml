@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="55" moduleid="55" modulename="page" contextid="154">
+  <page id="55">
+    <name>Exercise 44</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;If a particle with mass \(m\) moves with position vector \(\mathbf{r}(t)\), then its &lt;strong&gt;angular momentum&lt;/strong&gt; is defined as \(\mathbf{L}(t) = m\,\mathbf{r}(t)\times\mathbf{v}(t)\) and its &lt;strong&gt;torque&lt;/strong&gt; as \(\boldsymbol{\tau}(t) = m\,\mathbf{r}(t)\times\mathbf{a}(t)\). Show that \(\mathbf{L}'(t) = \boldsymbol{\tau}(t)\). Deduce that if \(\boldsymbol{\tau}(t) = \mathbf{0}\) for all \(t\), then \(\mathbf{L}(t)\) is constant. (This is the &lt;em&gt;law of conservation of angular momentum&lt;/em&gt;.)&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

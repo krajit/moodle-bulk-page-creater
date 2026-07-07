@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="5" moduleid="5" modulename="page" contextid="104">
+  <page id="5">
+    <name>Example 4</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;An object with mass \(m\) that moves in a circular path with constant angular speed \(\omega\) has position vector \(\mathbf{r}(t) = a\cos\omega t\,\mathbf{i} + a\sin\omega t\,\mathbf{j}\). Find the force acting on the object and show that it is directed toward the origin.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Solution.&lt;/strong&gt; To find the force, we first need to know the acceleration:&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{v}(t) = \mathbf{r}'(t) = -a\omega\sin\omega t\,\mathbf{i} + a\omega\cos\omega t\,\mathbf{j}
+\]&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{a}(t) = \mathbf{v}'(t) = -a\omega^2\cos\omega t\,\mathbf{i} - a\omega^2\sin\omega t\,\mathbf{j}
+\]&lt;/p&gt;
+&lt;p&gt;Therefore Newton's Second Law gives the force as&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{F}(t) = m\mathbf{a}(t) = -m\omega^2(a\cos\omega t\,\mathbf{i} + a\sin\omega t\,\mathbf{j})
+\]&lt;/p&gt;
+&lt;p&gt;Notice that \(\mathbf{F}(t) = -m\omega^2\,\mathbf{r}(t)\). This shows that the force acts in the direction opposite to the radius vector \(\mathbf{r}(t)\) and therefore points toward the origin (see Figure 5). Such a force is called a &lt;em&gt;centripetal&lt;/em&gt; (center-seeking) force.&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

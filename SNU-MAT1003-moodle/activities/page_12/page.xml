@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="12" moduleid="12" modulename="page" contextid="111">
+  <page id="12">
+    <name>Exercise 1</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;The table gives coordinates of a particle moving through space along a smooth curve.&lt;/p&gt;
+&lt;table&gt;
+&lt;tr&gt;&lt;th&gt;\(t\)&lt;/th&gt;&lt;th&gt;\(x\)&lt;/th&gt;&lt;th&gt;\(y\)&lt;/th&gt;&lt;th&gt;\(z\)&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;0&lt;/td&gt;&lt;td&gt;2.7&lt;/td&gt;&lt;td&gt;9.8&lt;/td&gt;&lt;td&gt;3.7&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;0.5&lt;/td&gt;&lt;td&gt;3.5&lt;/td&gt;&lt;td&gt;7.2&lt;/td&gt;&lt;td&gt;3.3&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;1.0&lt;/td&gt;&lt;td&gt;4.5&lt;/td&gt;&lt;td&gt;6.0&lt;/td&gt;&lt;td&gt;3.0&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;1.5&lt;/td&gt;&lt;td&gt;5.9&lt;/td&gt;&lt;td&gt;6.4&lt;/td&gt;&lt;td&gt;2.8&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;2.0&lt;/td&gt;&lt;td&gt;7.3&lt;/td&gt;&lt;td&gt;7.8&lt;/td&gt;&lt;td&gt;2.7&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;p&gt;(a) Find the average velocities over the time intervals \([0,\,1]\), \([0.5,\,1]\), \([1,\,2]\), and \([1,\,1.5]\).&lt;/p&gt;
+&lt;p&gt;(b) Estimate the velocity and speed of the particle at \(t = 1\).&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

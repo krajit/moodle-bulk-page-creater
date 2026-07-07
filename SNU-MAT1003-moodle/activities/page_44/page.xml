@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="44" moduleid="44" modulename="page" contextid="143">
+  <page id="44">
+    <name>Exercise 33</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;Water traveling along a straight portion of a river normally flows fastest in the middle, and the speed slows to almost zero at the banks. Consider a long straight stretch of river flowing north, with parallel banks 40 m apart. If the maximum water speed is 3 m/s, we can use a quadratic function as a basic model for the rate of water flow \(x\) units from the west bank:&lt;/p&gt;
+&lt;p&gt;\[
+f(x) = \frac{3}{400}\,x(40 - x)
+\]&lt;/p&gt;
+&lt;p&gt;(a) A boat proceeds at a constant speed of 5 m/s from a point \(A\) on the west bank while maintaining a heading perpendicular to the bank. How far down the river on the opposite bank will the boat touch shore? Graph the path of the boat.&lt;/p&gt;
+&lt;p&gt;(b) Suppose we would like to pilot the boat to land at the point \(B\) on the east bank directly opposite \(A\). If we maintain a constant speed of 5 m/s and a constant heading, find the angle at which the boat should head. Then graph the actual path the boat follows. Does the path seem realistic?&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

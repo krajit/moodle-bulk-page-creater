@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="4" moduleid="4" modulename="page" contextid="103">
+  <page id="4">
+    <name>Example 3</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;A moving particle starts at an initial position \(\mathbf{r}(0) = \langle 1, 0, 0\rangle\) with initial velocity \(\mathbf{v}(0) = \mathbf{i} - \mathbf{j} + \mathbf{k}\). Its acceleration is \(\mathbf{a}(t) = 4t\,\mathbf{i} + 6t\,\mathbf{j} + \mathbf{k}\). Find its velocity and position at time \(t\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Solution.&lt;/strong&gt; Since \(\mathbf{a}(t) = \mathbf{v}'(t)\), we have&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{v}(t) = \int \mathbf{a}(t)\,dt = \int(4t\,\mathbf{i} + 6t\,\mathbf{j} + \mathbf{k})\,dt = 2t^2\,\mathbf{i} + 3t^2\,\mathbf{j} + t\,\mathbf{k} + \mathbf{C}
+\]&lt;/p&gt;
+&lt;p&gt;To determine the value of the constant vector \(\mathbf{C}\), we use the fact that \(\mathbf{v}(0) = \mathbf{i} - \mathbf{j} + \mathbf{k}\). The preceding equation gives \(\mathbf{v}(0) = \mathbf{C}\), so \(\mathbf{C} = \mathbf{i} - \mathbf{j} + \mathbf{k}\) and&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{v}(t) = 2t^2\,\mathbf{i} + 3t^2\,\mathbf{j} + t\,\mathbf{k} + \mathbf{i} - \mathbf{j} + \mathbf{k} = (2t^2+1)\,\mathbf{i} + (3t^2-1)\,\mathbf{j} + (t+1)\,\mathbf{k}
+\]&lt;/p&gt;
+&lt;p&gt;Since \(\mathbf{v}(t) = \mathbf{r}'(t)\), we have&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{r}(t) = \int \mathbf{v}(t)\,dt = \int\bigl[(2t^2+1)\,\mathbf{i} + (3t^2-1)\,\mathbf{j} + (t+1)\,\mathbf{k}\bigr]\,dt
+\]&lt;/p&gt;
+&lt;p&gt;\[
+= \left(\tfrac{2}{3}t^3 + t\right)\mathbf{i} + (t^3 - t)\,\mathbf{j} + \left(\tfrac{1}{2}t^2 + t\right)\mathbf{k} + \mathbf{D}
+\]&lt;/p&gt;
+&lt;p&gt;Putting \(t = 0\), we find that \(\mathbf{D} = \mathbf{r}(0) = \mathbf{i}\), so the position at time \(t\) is given by&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{r}(t) = \left(\tfrac{2}{3}t^3 + t + 1\right)\mathbf{i} + (t^3 - t)\,\mathbf{j} + \left(\tfrac{1}{2}t^2 + t\right)\mathbf{k}
+\]&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

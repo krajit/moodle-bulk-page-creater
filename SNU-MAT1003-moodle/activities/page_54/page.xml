@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="54" moduleid="54" modulename="page" contextid="153">
+  <page id="54">
+    <name>Exercise 43</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;The magnitude of the acceleration vector \(\mathbf{a}\) is \(10\;\text{cm/s}^2\). Use the figure to estimate the tangential and normal components of \(\mathbf{a}\). [See textbook Figure for Exercise 43, which shows the acceleration vector drawn on a curve in the \(xy\)-plane.]&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

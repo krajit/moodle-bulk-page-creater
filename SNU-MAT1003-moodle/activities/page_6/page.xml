@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="6" moduleid="6" modulename="page" contextid="105">
+  <page id="6">
+    <name>Projectile Motion</name>
+    <intro>&lt;p&gt;Position, parametric equations, and range formula for a projectile.&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;When a projectile is fired with angle of elevation \(\alpha\) and initial speed \(v_0\), assuming air resistance is negligible and the only external force is gravity, the position function is&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{r}(t) = -\tfrac{1}{2}gt^2\,\mathbf{j} + t\mathbf{v}_0 \tag{3}
+\]&lt;/p&gt;
+&lt;p&gt;Writing \(|\mathbf{v}_0| = v_0\), so that \(\mathbf{v}_0 = v_0\cos\alpha\,\mathbf{i} + v_0\sin\alpha\,\mathbf{j}\), the parametric equations of the trajectory are&lt;/p&gt;
+&lt;p&gt;\[
+x = (v_0\cos\alpha)\,t \qquad y = (v_0\sin\alpha)\,t - \tfrac{1}{2}g t^2 \tag{4}
+\]&lt;/p&gt;
+&lt;p&gt;The horizontal distance \(d\) (the &lt;em&gt;range&lt;/em&gt;) is the value of \(x\) when \(y = 0\). Setting \(y = 0\) gives \(t = 0\) or \(t = 2v_0\sin\alpha/g\). This second value then gives&lt;/p&gt;
+&lt;p&gt;\[
+d = \frac{v_0^2\sin 2\alpha}{g}
+\]&lt;/p&gt;
+&lt;p&gt;The range \(d\) has its maximum value when \(\sin 2\alpha = 1\), that is, \(\alpha = 45°\). (The path of the projectile is part of a parabola, since \(y\) is a quadratic function of \(x\).)&lt;/p&gt;
+&lt;p&gt;The derivation of these results is given in full in Example 5.&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

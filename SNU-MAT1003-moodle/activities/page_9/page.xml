@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="9" moduleid="9" modulename="page" contextid="108">
+  <page id="9">
+    <name>Tangential and Normal Components of Acceleration</name>
+    <intro>&lt;p&gt;Decomposing acceleration into tangential and normal components.&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;When we study the motion of a particle, it is often useful to resolve the acceleration into two components, one in the direction of the tangent and the other in the direction of the normal. If we write \(v = |\mathbf{v}|\) for the speed of the particle, then&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{T}(t) = \frac{\mathbf{r}'(t)}{|\mathbf{r}'(t)|} = \frac{\mathbf{v}(t)}{|\mathbf{v}(t)|} = \frac{\mathbf{v}}{v}
+\]&lt;/p&gt;
+&lt;p&gt;and so \(\mathbf{v} = v\mathbf{T}\).&lt;/p&gt;
+&lt;p&gt;If we differentiate both sides of this equation with respect to \(t\), we get&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{a} = \mathbf{v}' = v'\mathbf{T} + v\mathbf{T}' \tag{5}
+\]&lt;/p&gt;
+&lt;p&gt;If we use the expression for the curvature given by Equation 13.3.9, then we have&lt;/p&gt;
+&lt;p&gt;\[
+\kappa = \frac{|\mathbf{T}'|}{|\mathbf{r}'|} = \frac{|\mathbf{T}'|}{v} \qquad \text{so} \qquad |\mathbf{T}'| = \kappa v \tag{6}
+\]&lt;/p&gt;
+&lt;p&gt;The unit normal vector was defined in the preceding section as \(\mathbf{N} = \mathbf{T}'/|\mathbf{T}'|\), so (6) gives&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{T}' = |\mathbf{T}'|\mathbf{N} = \kappa v\mathbf{N}
+\]&lt;/p&gt;
+&lt;p&gt;and Equation 5 becomes&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{a} = v'\mathbf{T} + \kappa v^2\mathbf{N} \tag{7}
+\]&lt;/p&gt;
+&lt;p&gt;Writing \(a_T\) and \(a_N\) for the &lt;strong&gt;tangential&lt;/strong&gt; and &lt;strong&gt;normal&lt;/strong&gt; components of acceleration, we have \(\mathbf{a} = a_T\mathbf{T} + a_N\mathbf{N}\), where&lt;/p&gt;
+&lt;p&gt;\[
+a_T = v' \qquad \text{and} \qquad a_N = \kappa v^2 \tag{8}
+\]&lt;/p&gt;
+&lt;p&gt;This resolution is illustrated in Figure 7.&lt;/p&gt;
+&lt;p&gt;The tangential component of acceleration is \(v'\), the rate of change of speed, and the normal component of acceleration is \(\kappa v^2\), the curvature times the square of the speed. If we think of a passenger in a car — a sharp turn in a road means a large value of the curvature \(\kappa\), so the component of the acceleration perpendicular to the motion is large and the passenger is thrown against a car door. High speed around the turn has the same effect; in fact, if you double your speed, \(a_N\) is increased by a factor of 4.&lt;/p&gt;
+&lt;p&gt;Although we have expressions for the tangential and normal components of acceleration in Equations 8, it's desirable to have expressions that depend only on \(\mathbf{r}\), \(\mathbf{r}'\), and \(\mathbf{r}''\). Taking the dot product of \(\mathbf{v} = v\mathbf{T}\) with \(\mathbf{a}\) as given by Equation 7:&lt;/p&gt;
+&lt;p&gt;\[
+\mathbf{v}\cdot\mathbf{a} = vv'\mathbf{T}\cdot\mathbf{T} + \kappa v^3\mathbf{T}\cdot\mathbf{N} = vv' \qquad (\text{since }\mathbf{T}\cdot\mathbf{T}=1\text{ and }\mathbf{T}\cdot\mathbf{N}=0)
+\]&lt;/p&gt;
+&lt;p&gt;Therefore&lt;/p&gt;
+&lt;p&gt;\[
+a_T = v' = \frac{\mathbf{v}\cdot\mathbf{a}}{v} = \frac{\mathbf{r}'(t)\cdot\mathbf{r}''(t)}{|\mathbf{r}'(t)|} \tag{9}
+\]&lt;/p&gt;
+&lt;p&gt;Using the formula for curvature given by Theorem 13.3.10, we have&lt;/p&gt;
+&lt;p&gt;\[
+a_N = \kappa v^2 = \frac{|\mathbf{r}'(t)\times\mathbf{r}''(t)|}{|\mathbf{r}'(t)|^3}\,|\mathbf{r}'(t)|^2 = \frac{|\mathbf{r}'(t)\times\mathbf{r}''(t)|}{|\mathbf{r}'(t)|} \tag{10}
+\]&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>

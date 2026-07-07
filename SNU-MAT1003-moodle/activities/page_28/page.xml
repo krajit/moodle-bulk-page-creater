@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="28" moduleid="28" modulename="page" contextid="127">
+  <page id="28">
+    <name>Exercise 17</name>
+    <intro>&lt;p&gt;&lt;/p&gt;</intro>
+    <introformat>1</introformat>
+    <content>&lt;p&gt;(a) Find the position vector of a particle that has the given acceleration and the specified initial velocity and position. (b) Use a computer to graph the path of the particle.&lt;/p&gt;
+&lt;p&gt;\[\mathbf{a}(t) = 2t\,\mathbf{i} + \sin t\,\mathbf{j} + \cos 2t\,\mathbf{k},\quad \mathbf{v}(0) = \mathbf{i},\quad \mathbf{r}(0) = \mathbf{j}\]&lt;/p&gt;</content>
+    <contentformat>1</contentformat>
+    <legacyfiles>0</legacyfiles>
+    <legacyfileslast>$@NULL@$</legacyfileslast>
+    <display>5</display>
+    <displayoptions>a:3:{s:12:"printheading";s:1:"1";s:10:"printintro";s:1:"0";s:17:"printlastmodified";s:1:"0";}</displayoptions>
+    <revision>1</revision>
+    <timemodified>1751328000</timemodified>
+  </page>
+</activity>
